@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "TeachMe",
+    "tagline": "Smart Education & Memory Platform",
+    "languages": { "uz": "O‘zbek", "ru": "Русский", "en": "English" },
+    "theme": { "light": "Light", "dark": "Dark" },
+    "actions": {
+      "login": "Login",
+      "register": "Sign up",
+      "learned": "Learned",
+      "later": "Later",
+      "hard": "Hard",
+      "favorite": "Favorite",
+      "submit": "Submit",
+      "save": "Save",
+      "cancel": "Cancel",
+      "next": "Next",
+      "back": "Back",
+      "search": "Search",
+      "filter": "Filter",
+      "logout": "Log out"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "articles": "Articles",
+    "proverbs": "Proverbs",
+    "directions": "Directions",
+    "privacy": "Privacy policy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "dashboard": "Dashboard",
+    "learn": "Learn",
+    "review": "Review",
+    "mnemonic": "Mnemonic",
+    "tests": "Tests",
+    "challenges": "Challenges",
+    "profile": "Profile",
+    "settings": "Settings",
+    "admin": "Admin"
+  },
+  "landing": {
+    "hero": {
+      "title": "Knowledge is power. TeachMe — the shortest path to it.",
+      "subtitle": "Specialised platform for state security personnel, military, applicants and self-learners.",
+      "cta": "Get started"
+    },
+    "stats": {
+      "users": "Users",
+      "infocards": "Infocards",
+      "articles": "Articles",
+      "tests": "Tests"
+    },
+    "features": {
+      "infocards": "Short knowledge cards",
+      "infocardsBody": "Personalised by your role and interests.",
+      "spaced": "Spaced repetition",
+      "spacedBody": "Reinforce what you learn with smart intervals.",
+      "challenges": "Challenges",
+      "challengesBody": "10 / 40 / 100 day challenges with streaks.",
+      "levels": "Levels & XP",
+      "levelsBody": "Ten progression levels with transparent XP."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "noAccount": "No account?",
+      "register": "Sign up"
+    },
+    "register": {
+      "title": "Create account",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "birthDate": "Birth date",
+      "gender": "Gender",
+      "workspace": "Field",
+      "education": "Education",
+      "interests": "Interests",
+      "country": "Country",
+      "region": "Region",
+      "consent": "I accept the privacy policy",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "todayPlan": "Today's plan",
+    "yourLevel": "Your level",
+    "streak": "Streak",
+    "recommended": "Recommended cards",
+    "recentTests": "Recent tests",
+    "nothing": "Nothing yet."
+  },
+  "learn": {
+    "title": "Learn",
+    "empty": "No recommended cards.",
+    "graded": "Marked"
+  },
+  "review": {
+    "title": "Review",
+    "empty": "No reviews due today.",
+    "grade": "Did you remember?",
+    "again": "Again",
+    "hard": "Hard",
+    "good": "Good",
+    "easy": "Easy"
+  },
+  "tests": {
+    "title": "Tests",
+    "start": "Start",
+    "timeLeft": "Time left",
+    "result": "Result",
+    "score": "Score",
+    "correct": "Correct",
+    "incorrect": "Incorrect"
+  },
+  "challenges": {
+    "title": "Challenges",
+    "join": "Join",
+    "day": "Day",
+    "completed": "Completed",
+    "streak": "Streak"
+  },
+  "admin": {
+    "dashboard": "Admin dashboard",
+    "users": "Users",
+    "infocards": "Infocards",
+    "mnemonics": "Mnemonics",
+    "tests": "Tests",
+    "challenges": "Challenges",
+    "articles": "Articles",
+    "proverbs": "Proverbs",
+    "categories": "Categories",
+    "workspaces": "Workspaces",
+    "notifications": "Notifications",
+    "analytics": "Analytics",
+    "auditLog": "Audit log"
+  }
+}

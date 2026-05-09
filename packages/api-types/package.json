@@ -1,0 +1,10 @@
+{
+  "name": "@teachme/api-types",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "generate": "openapi-typescript schema.yaml -o index.ts"
+  }
+}

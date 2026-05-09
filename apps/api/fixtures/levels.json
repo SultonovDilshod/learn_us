@@ -1,0 +1,12 @@
+[
+  {"model": "learning.level", "pk": 1, "fields": {"rank": 1, "name": "Beginner", "min_xp": 0, "max_xp": 100}},
+  {"model": "learning.level", "pk": 2, "fields": {"rank": 2, "name": "Learner", "min_xp": 101, "max_xp": 300}},
+  {"model": "learning.level", "pk": 3, "fields": {"rank": 3, "name": "Active Learner", "min_xp": 301, "max_xp": 600}},
+  {"model": "learning.level", "pk": 4, "fields": {"rank": 4, "name": "Skilled", "min_xp": 601, "max_xp": 1000}},
+  {"model": "learning.level", "pk": 5, "fields": {"rank": 5, "name": "Advanced", "min_xp": 1001, "max_xp": 1600}},
+  {"model": "learning.level", "pk": 6, "fields": {"rank": 6, "name": "Expert Candidate", "min_xp": 1601, "max_xp": 2400}},
+  {"model": "learning.level", "pk": 7, "fields": {"rank": 7, "name": "Expert", "min_xp": 2401, "max_xp": 3500}},
+  {"model": "learning.level", "pk": 8, "fields": {"rank": 8, "name": "Master", "min_xp": 3501, "max_xp": 5000}},
+  {"model": "learning.level", "pk": 9, "fields": {"rank": 9, "name": "Elite", "min_xp": 5001, "max_xp": 7000}},
+  {"model": "learning.level", "pk": 10, "fields": {"rank": 10, "name": "Legend", "min_xp": 7001, "max_xp": 999999999}}
+]

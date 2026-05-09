@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "TeachMe",
+    "tagline": "Умная платформа обучения и памяти",
+    "languages": { "uz": "O‘zbek", "ru": "Русский", "en": "English" },
+    "theme": { "light": "Светлая", "dark": "Тёмная" },
+    "actions": {
+      "login": "Вход",
+      "register": "Регистрация",
+      "learned": "Выучил",
+      "later": "Позже",
+      "hard": "Сложно",
+      "favorite": "В избранное",
+      "submit": "Отправить",
+      "save": "Сохранить",
+      "cancel": "Отмена",
+      "next": "Далее",
+      "back": "Назад",
+      "search": "Поиск",
+      "filter": "Фильтр",
+      "logout": "Выйти"
+    }
+  },
+  "nav": {
+    "home": "Главная",
+    "about": "О платформе",
+    "articles": "Статьи",
+    "proverbs": "Пословицы",
+    "directions": "Направления",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "contact": "Контакты",
+    "dashboard": "Дашборд",
+    "learn": "Обучение",
+    "review": "Повторение",
+    "mnemonic": "Мнемоника",
+    "tests": "Тесты",
+    "challenges": "Челленджи",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "admin": "Админ"
+  },
+  "landing": {
+    "hero": {
+      "title": "Знание — сила. TeachMe — кратчайший путь к знаниям.",
+      "subtitle": "Специализированная платформа для сотрудников органов госбезопасности, военных, абитуриентов и самостоятельных учеников.",
+      "cta": "Начать сейчас"
+    },
+    "stats": {
+      "users": "Пользователи",
+      "infocards": "Карточки знаний",
+      "articles": "Статьи",
+      "tests": "Тесты"
+    },
+    "features": {
+      "infocards": "Короткие карточки знаний",
+      "infocardsBody": "Персонализация по специальности.",
+      "spaced": "Интервальное повторение",
+      "spacedBody": "Закрепляйте выученное по интервалам.",
+      "challenges": "Челленджи",
+      "challengesBody": "10 / 40 / 100-дневные курсы и стрик.",
+      "levels": "Level / XP",
+      "levelsBody": "10 уровней и прозрачный XP."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Войти",
+      "email": "Email",
+      "password": "Пароль",
+      "submit": "Войти",
+      "noAccount": "Нет аккаунта?",
+      "register": "Зарегистрируйтесь"
+    },
+    "register": {
+      "title": "Регистрация",
+      "firstName": "Имя",
+      "lastName": "Фамилия",
+      "email": "Email",
+      "phone": "Телефон",
+      "password": "Пароль",
+      "birthDate": "Дата рождения",
+      "gender": "Пол",
+      "workspace": "Сфера деятельности",
+      "education": "Образование",
+      "interests": "Интересы",
+      "country": "Страна",
+      "region": "Область",
+      "consent": "Согласен с политикой конфиденциальности",
+      "submit": "Зарегистрироваться",
+      "haveAccount": "Уже есть аккаунт?"
+    }
+  },
+  "dashboard": {
+    "welcome": "Добро пожаловать",
+    "todayPlan": "План на сегодня",
+    "yourLevel": "Ваш уровень",
+    "streak": "Стрик",
+    "recommended": "Рекомендованные карточки",
+    "recentTests": "Последние тесты",
+    "nothing": "Пока пусто."
+  },
+  "learn": {
+    "title": "Обучение",
+    "empty": "Рекомендованных карточек нет.",
+    "graded": "Отмечено"
+  },
+  "review": {
+    "title": "Повторение",
+    "empty": "Сегодня повторений нет.",
+    "grade": "Помните?",
+    "again": "Ещё",
+    "hard": "Сложно",
+    "good": "Хорошо",
+    "easy": "Легко"
+  },
+  "tests": {
+    "title": "Тесты",
+    "start": "Начать",
+    "timeLeft": "Осталось времени",
+    "result": "Результат",
+    "score": "Балл",
+    "correct": "Верно",
+    "incorrect": "Неверно"
+  },
+  "challenges": {
+    "title": "Челленджи",
+    "join": "Присоединиться",
+    "day": "День",
+    "completed": "Выполнено",
+    "streak": "Стрик"
+  },
+  "admin": {
+    "dashboard": "Админ-дашборд",
+    "users": "Пользователи",
+    "infocards": "Инфокарты",
+    "mnemonics": "Мнемоники",
+    "tests": "Тесты",
+    "challenges": "Челленджи",
+    "articles": "Статьи",
+    "proverbs": "Пословицы",
+    "categories": "Категории",
+    "workspaces": "Воркспейсы",
+    "notifications": "Уведомления",
+    "analytics": "Аналитика",
+    "auditLog": "Audit log"
+  }
+}

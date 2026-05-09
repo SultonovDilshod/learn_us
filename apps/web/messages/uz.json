@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "TeachMe",
+    "tagline": "Aqlli ta'lim va xotira platformasi",
+    "languages": { "uz": "O‘zbek", "ru": "Русский", "en": "English" },
+    "theme": { "light": "Yorug‘", "dark": "Qorong‘i" },
+    "actions": {
+      "login": "Kirish",
+      "register": "Ro‘yxatdan o‘tish",
+      "learned": "O‘rgandim",
+      "later": "Keyinroq",
+      "hard": "Qiyin",
+      "favorite": "Sevimli",
+      "submit": "Yuborish",
+      "save": "Saqlash",
+      "cancel": "Bekor qilish",
+      "next": "Keyingi",
+      "back": "Orqaga",
+      "search": "Qidirish",
+      "filter": "Filter",
+      "logout": "Chiqish"
+    }
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Platforma haqida",
+    "articles": "Maqolalar",
+    "proverbs": "Maqollar",
+    "directions": "Yo‘nalishlar",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "contact": "Aloqa",
+    "dashboard": "Dashboard",
+    "learn": "O‘rganish",
+    "review": "Takrorlash",
+    "mnemonic": "Mnemonic",
+    "tests": "Testlar",
+    "challenges": "Challenge",
+    "profile": "Profil",
+    "settings": "Sozlamalar",
+    "admin": "Admin"
+  },
+  "landing": {
+    "hero": {
+      "title": "Bilim — kuch. TeachMe — bilimga eng qisqa yo‘l.",
+      "subtitle": "Davlat xavfsizlik organlari xodimlari, harbiylar, abituriyentlar va mustaqil izlanuvchilar uchun ixtisoslashtirilgan ta'lim platformasi.",
+      "cta": "Hoziroq boshlash"
+    },
+    "stats": {
+      "users": "Foydalanuvchilar",
+      "infocards": "Bilim kartalari",
+      "articles": "Maqolalar",
+      "tests": "Testlar"
+    },
+    "features": {
+      "infocards": "Qisqa bilim kartalari",
+      "infocardsBody": "Soha bo‘yicha shaxsiylashtirilgan tavsiyalar.",
+      "spaced": "Spaced repetition",
+      "spacedBody": "Yodlanganlarni intervalli takrorlash bilan mustahkamlang.",
+      "challenges": "Challenge'lar",
+      "challengesBody": "10 / 40 / 100 kunlik kursda streak'ni saqlang.",
+      "levels": "Level / XP",
+      "levelsBody": "10 darajali o‘sish va shaffof XP."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Tizimga kirish",
+      "email": "Email",
+      "password": "Parol",
+      "submit": "Kirish",
+      "noAccount": "Hisobingiz yo‘qmi?",
+      "register": "Ro‘yxatdan o‘ting"
+    },
+    "register": {
+      "title": "Ro‘yxatdan o‘tish",
+      "firstName": "Ism",
+      "lastName": "Familiya",
+      "email": "Email",
+      "phone": "Telefon",
+      "password": "Parol",
+      "birthDate": "Tug‘ilgan sana",
+      "gender": "Jinsi",
+      "workspace": "Faoliyat turi",
+      "education": "Ma'lumoti",
+      "interests": "Qiziqishlar",
+      "country": "Davlat",
+      "region": "Viloyat",
+      "consent": "Maxfiylik siyosatiga roziman",
+      "submit": "Ro‘yxatdan o‘tish",
+      "haveAccount": "Hisobingiz bormi?"
+    }
+  },
+  "dashboard": {
+    "welcome": "Xush kelibsiz",
+    "todayPlan": "Bugungi reja",
+    "yourLevel": "Sizning darajangiz",
+    "streak": "Davomiylik",
+    "recommended": "Tavsiya etilgan kartalar",
+    "recentTests": "So‘nggi testlar",
+    "nothing": "Hozircha bo‘sh."
+  },
+  "learn": {
+    "title": "O‘rganish",
+    "empty": "Tavsiya etilgan karta topilmadi.",
+    "graded": "Belgilandi"
+  },
+  "review": {
+    "title": "Takrorlash",
+    "empty": "Bugun takrorlanadigan karta yo‘q.",
+    "grade": "Eslab qoldingizmi?",
+    "again": "Yana",
+    "hard": "Qiyin",
+    "good": "Yaxshi",
+    "easy": "Oson"
+  },
+  "tests": {
+    "title": "Testlar",
+    "start": "Boshlash",
+    "timeLeft": "Qolgan vaqt",
+    "result": "Natija",
+    "score": "Ball",
+    "correct": "To‘g‘ri",
+    "incorrect": "Noto‘g‘ri"
+  },
+  "challenges": {
+    "title": "Challenge'lar",
+    "join": "Qo‘shilish",
+    "day": "Kun",
+    "completed": "Bajarildi",
+    "streak": "Streak"
+  },
+  "admin": {
+    "dashboard": "Admin dashboard",
+    "users": "Foydalanuvchilar",
+    "infocards": "Infocard'lar",
+    "mnemonics": "Mnemonic'lar",
+    "tests": "Testlar",
+    "challenges": "Challenge'lar",
+    "articles": "Maqolalar",
+    "proverbs": "Maqollar",
+    "categories": "Kategoriyalar",
+    "workspaces": "Workspace'lar",
+    "notifications": "Notification'lar",
+    "analytics": "Analytics",
+    "auditLog": "Audit log"
+  }
+}

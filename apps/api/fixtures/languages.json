@@ -1,0 +1,5 @@
+[
+  {"model": "taxonomy.language", "pk": 1, "fields": {"code": "uz", "name": "O‘zbek"}},
+  {"model": "taxonomy.language", "pk": 2, "fields": {"code": "ru", "name": "Русский"}},
+  {"model": "taxonomy.language", "pk": 3, "fields": {"code": "en", "name": "English"}}
+]

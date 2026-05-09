@@ -1,0 +1,11 @@
+[
+  {"model": "taxonomy.workspacetype", "pk": 1, "fields": {"slug": "customs", "name_i18n": {"uz": "Bojxona", "ru": "Таможня", "en": "Customs"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 2, "fields": {"slug": "interior", "name_i18n": {"uz": "IIV", "ru": "МВД", "en": "Internal Affairs"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 3, "fields": {"slug": "national-guard", "name_i18n": {"uz": "Milliy gvardiya", "ru": "Национальная гвардия", "en": "National Guard"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 4, "fields": {"slug": "prosecutor", "name_i18n": {"uz": "Prokuratura", "ru": "Прокуратура", "en": "Prosecutor's office"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 5, "fields": {"slug": "applicant", "name_i18n": {"uz": "Abituriyent", "ru": "Абитуриент", "en": "Applicant"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 6, "fields": {"slug": "cadet", "name_i18n": {"uz": "Kursant", "ru": "Курсант", "en": "Cadet"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 7, "fields": {"slug": "self-learner", "name_i18n": {"uz": "Mustaqil izlanuvchi", "ru": "Самостоятельный обучающийся", "en": "Self learner"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 8, "fields": {"slug": "university-student", "name_i18n": {"uz": "Oliy o‘quv yurti talabasi", "ru": "Студент вуза", "en": "University student"}, "is_active": true, "is_custom": false}},
+  {"model": "taxonomy.workspacetype", "pk": 9, "fields": {"slug": "other", "name_i18n": {"uz": "Boshqa", "ru": "Другое", "en": "Other"}, "is_active": true, "is_custom": false}}
+]

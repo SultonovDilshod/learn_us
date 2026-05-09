@@ -1,0 +1,9 @@
+[
+  {"model": "taxonomy.educationlevel", "pk": 1, "fields": {"slug": "secondary", "name_i18n": {"uz": "O‘rta", "ru": "Среднее", "en": "Secondary"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 2, "fields": {"slug": "secondary-special", "name_i18n": {"uz": "O‘rta maxsus", "ru": "Среднее специальное", "en": "Secondary specialised"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 3, "fields": {"slug": "higher", "name_i18n": {"uz": "Oliy", "ru": "Высшее", "en": "Higher"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 4, "fields": {"slug": "bachelor", "name_i18n": {"uz": "Bakalavr", "ru": "Бакалавр", "en": "Bachelor"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 5, "fields": {"slug": "master", "name_i18n": {"uz": "Magistr", "ru": "Магистр", "en": "Master"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 6, "fields": {"slug": "phd", "name_i18n": {"uz": "PhD", "ru": "PhD", "en": "PhD"}, "is_active": true}},
+  {"model": "taxonomy.educationlevel", "pk": 7, "fields": {"slug": "other", "name_i18n": {"uz": "Boshqa", "ru": "Другое", "en": "Other"}, "is_active": true}}
+]

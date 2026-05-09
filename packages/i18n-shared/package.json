@@ -1,0 +1,6 @@
+{
+  "name": "@teachme/i18n-shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./index.ts"
+}
