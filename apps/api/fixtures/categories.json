@@ -1,0 +1,10 @@
+[
+  {"model": "taxonomy.category", "pk": 1, "fields": {"slug": "nature", "name_i18n": {"uz": "Tabiat", "ru": "Природа", "en": "Nature"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 2, "fields": {"slug": "math", "name_i18n": {"uz": "Matematika", "ru": "Математика", "en": "Math"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 3, "fields": {"slug": "religion", "name_i18n": {"uz": "Din", "ru": "Религия", "en": "Religion"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 4, "fields": {"slug": "military-uniform", "name_i18n": {"uz": "Harbiy forma", "ru": "Военная форма", "en": "Military uniform"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 5, "fields": {"slug": "geography", "name_i18n": {"uz": "Geografiya", "ru": "География", "en": "Geography"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 6, "fields": {"slug": "history", "name_i18n": {"uz": "Tarix", "ru": "История", "en": "History"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 7, "fields": {"slug": "law", "name_i18n": {"uz": "Huquq", "ru": "Право", "en": "Law"}, "is_active": true}},
+  {"model": "taxonomy.category", "pk": 8, "fields": {"slug": "general", "name_i18n": {"uz": "Umumiy bilim", "ru": "Общие знания", "en": "General knowledge"}, "is_active": true}}
+]

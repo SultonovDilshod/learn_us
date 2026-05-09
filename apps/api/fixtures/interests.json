@@ -1,0 +1,18 @@
+[
+  {"model": "taxonomy.interest", "pk": 1, "fields": {"slug": "history", "name_i18n": {"uz": "Tarix", "ru": "История", "en": "History"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 2, "fields": {"slug": "geography", "name_i18n": {"uz": "Geografiya", "ru": "География", "en": "Geography"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 3, "fields": {"slug": "math", "name_i18n": {"uz": "Matematika", "ru": "Математика", "en": "Math"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 4, "fields": {"slug": "law", "name_i18n": {"uz": "Huquq", "ru": "Право", "en": "Law"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 5, "fields": {"slug": "customs", "name_i18n": {"uz": "Bojxona", "ru": "Таможня", "en": "Customs"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 6, "fields": {"slug": "military", "name_i18n": {"uz": "Harbiy bilimlar", "ru": "Военное дело", "en": "Military knowledge"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 7, "fields": {"slug": "religion", "name_i18n": {"uz": "Din", "ru": "Религия", "en": "Religion"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 8, "fields": {"slug": "nature", "name_i18n": {"uz": "Tabiat", "ru": "Природа", "en": "Nature"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 9, "fields": {"slug": "politics", "name_i18n": {"uz": "Siyosat", "ru": "Политика", "en": "Politics"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 10, "fields": {"slug": "world-news", "name_i18n": {"uz": "Jahon yangiliklari", "ru": "Мировые новости", "en": "World news"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 11, "fields": {"slug": "proverbs", "name_i18n": {"uz": "Maqollar", "ru": "Пословицы", "en": "Proverbs"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 12, "fields": {"slug": "english", "name_i18n": {"uz": "Ingliz tili", "ru": "Английский", "en": "English"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 13, "fields": {"slug": "russian", "name_i18n": {"uz": "Rus tili", "ru": "Русский", "en": "Russian"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 14, "fields": {"slug": "iq-test", "name_i18n": {"uz": "IQ test", "ru": "IQ тест", "en": "IQ test"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 15, "fields": {"slug": "general-knowledge", "name_i18n": {"uz": "Umumiy bilim", "ru": "Общие знания", "en": "General knowledge"}, "is_active": true}},
+  {"model": "taxonomy.interest", "pk": 16, "fields": {"slug": "professional", "name_i18n": {"uz": "Kasbiy tayyorgarlik", "ru": "Профподготовка", "en": "Professional training"}, "is_active": true}}
+]
