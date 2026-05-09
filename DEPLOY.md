@@ -16,7 +16,57 @@ Bitta Railway **project** ichida 4 ta service bo‘ladi:
 
 1. Railway hisob: <https://railway.app> (GitHub orqali kirish).
 2. GitHub'da repo: `SultonovDilshod/learn_us` (allaqachon mavjud).
-3. CLI (ixtiyoriy): `npm i -g @railway/cli` va `railway login`.
+3. **Railway CLI** (avtomatik env-setup uchun zarur):
+   ```bash
+   npm i -g @railway/cli
+   railway login            # browserda autentifikatsiya
+   ```
+
+---
+
+## Avtomatik env setup (CLI orqali — tavsiya)
+
+Loyihada quyidagi yordamchi fayllar mavjud:
+
+| Fayl                              | Vazifasi                                                          |
+| --------------------------------- | ----------------------------------------------------------------- |
+| `scripts/gen-secrets.sh`          | `DJANGO_SECRET_KEY`, `JWT_SIGNING_KEY`, `ADMIN_PASSWORD` generatsiya |
+| `scripts/railway-setup.sh`        | Railway CLI orqali api/web service env'ni avtomatik to‘ldiradi    |
+| `apps/api/.env.railway.example`   | API service uchun barcha env namunasi                             |
+| `apps/web/.env.railway.example`   | Web service uchun barcha env namunasi                             |
+
+**Tartib (1–4 bo‘limlardagi service'larni yaratgandan keyin):**
+
+```bash
+# Repo ildizida bir martalik:
+railway link                                # to'g'ri Railway project'ni tanlang
+
+# 1) API service variables (secrets avto, DATABASE_URL/REDIS_URL reference):
+./scripts/railway-setup.sh api --service teachme-api
+
+# 2) API public URL paydo bo'lgach, web service variables:
+API_URL=https://<api-service>.up.railway.app \
+  ./scripts/railway-setup.sh web --service teachme-web
+
+# 3) Web public URL paydo bo'lgach, api'ga CORS/CSRF qo'shish:
+CORS_ORIGINS=https://<web-service>.up.railway.app \
+CSRF_TRUSTED_ORIGINS=https://<web-service>.up.railway.app \
+  ./scripts/railway-setup.sh api --service teachme-api --force
+```
+
+Skript shularni qiladi:
+- `python -c "import secrets"` orqali kuchli secret'larni avto-yaratadi
+- `${{Postgres.DATABASE_URL}}` / `${{Redis.REDIS_URL}}` reference'larini verbatim yuboradi (runtime'da Railway plugin qiymatlariga aylanadi)
+- Mavjud variable'larni qaytadan yozmaydi (`--force` bilan majburlash mumkin)
+- Yakunda `ADMIN_EMAIL` + avto-generatsiya qilingan `ADMIN_PASSWORD`'ni chiqaradi — **darhol saqlab qo‘ying**
+
+Agar dashboard'dan qo‘lda kiritmoqchi bo‘lsang, `apps/api/.env.railway.example` va `apps/web/.env.railway.example` fayllarini namuna sifatida ishlat.
+
+Faqat secrets generatsiya qilmoqchi bo‘lsangiz:
+```bash
+./scripts/gen-secrets.sh > .secrets.local        # gitignored
+cat .secrets.local
+```
 
 ---
 
