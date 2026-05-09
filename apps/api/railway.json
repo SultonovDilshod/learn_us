@@ -1,0 +1,14 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "pip install --no-cache-dir -r requirements.txt && python manage.py collectstatic --noinput"
+  },
+  "deploy": {
+    "startCommand": "python manage.py migrate --noinput && python manage.py loaddata fixtures/languages.json fixtures/workspaces.json fixtures/education_levels.json fixtures/interests.json fixtures/categories.json fixtures/levels.json || true && python manage.py seed_admin && gunicorn teachme.wsgi:application --bind 0.0.0.0:$PORT --workers 3 --timeout 60 --access-logfile - --error-logfile -",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 3,
+    "healthcheckPath": "/api/v1/health",
+    "healthcheckTimeout": 30
+  }
+}

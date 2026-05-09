@@ -1,0 +1,2 @@
+release: python manage.py migrate --noinput && python manage.py collectstatic --noinput && python manage.py loaddata fixtures/languages.json fixtures/workspaces.json fixtures/education_levels.json fixtures/interests.json fixtures/categories.json fixtures/levels.json && python manage.py seed_admin
+web: gunicorn teachme.wsgi:application --bind 0.0.0.0:$PORT --workers 3 --timeout 60 --access-logfile - --error-logfile -

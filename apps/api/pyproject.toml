@@ -24,6 +24,8 @@ dependencies = [
     "dj-rest-auth>=6.0",
     "django-ratelimit>=4.1",
     "requests>=2.32",
+    "gunicorn>=22.0",
+    "whitenoise>=6.7",
 ]
 
 [project.optional-dependencies]
